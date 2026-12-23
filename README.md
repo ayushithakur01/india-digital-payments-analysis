@@ -1,4 +1,4 @@
-# 🇮🇳 India Digital Payments Analysis
+#  India Digital Payments Analysis
 
 ### Understanding how India pays, how payment habits are changing, and what the numbers reveal.
 
